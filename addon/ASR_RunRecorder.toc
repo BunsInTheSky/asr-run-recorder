@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: ASR Run Recorder
+## Notes: Volunteer run logger for balance review. Off until you opt in. Names are hashed unless you turn them on.
+## Author: Azeroth Survivors Reborn
+## Version: 1.2.0
+## Dependencies: AzerothSurvivorsAPI
+## SavedVariables: ASR_RunRecorderDB, ASR_RunRecorderExport
+ASR_RunRecorder.lua

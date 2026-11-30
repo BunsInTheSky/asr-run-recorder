@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+out/
+asr-aggregate/
+*.log
+# Local game logs must never be committed
+**/SavedVariables/
+**/*ASR_RunRecorder.lua
+!addon/ASR_RunRecorder.lua
+!tests/fixtures/**
